@@ -1,0 +1,24 @@
+{
+  "name": "har2csv",
+  "version": "1.0.0",
+  "description": "CLI tool to convert HAR files to CSV format",
+  "type": "module",
+  "main": "lib/convert.js",
+  "bin": {
+    "har2csv": "./bin/har2csv.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "har",
+    "csv",
+    "cli",
+    "converter"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
